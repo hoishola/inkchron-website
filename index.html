@@ -1,13 +1,212 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>inkchron-website</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f6f2" />
+  <meta name="description" content="InkChron is a home for technical notes, with timestamped writing, version history, and a workspace that grows with your ideas." />
+  <title>InkChron | Notes that remember</title>
+  <link rel="icon" type="image/png" href="assets/Glossy%20Blue%20Ink%20Clock%20Icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <h1>inkchron-website</h1>
-  <script src="script.js"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#" aria-label="InkChron home">
+      <img class="brand-mark" src="assets/Glossy Blue Ink Clock Icon.png" alt="" />
+      <span>InkChron</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#history">Writing History</a>
+      <a href="#workflow">Workspace</a>
+      <a class="nav-cta" data-app-link href="https://inkchron.pages.dev">Open InkChron <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero">
+      <div class="hero-content">
+        <div class="eyebrow">A better home for technical thinking.</div>
+        <h1>Your notes.<br>Your thinking.<br><em>Every version.</em></h1>
+        <p class="hero-copy">A personal workspace for writing, learning, and documenting code. Give your ideas room to grow, and preserve how your thinking evolves along the way.</p>
+        <div class="hero-actions">
+          <a class="button" data-app-link href="https://inkchron.pages.dev">Open InkChron <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#history">See writing history ↓</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="screenshot-frame hero-screenshot">
+          <img src="assets/InkChron-Main-Workspace.png" width="2189" height="1361" alt="InkChron workspace with notebook navigation, note list, and a timestamped journal entry" fetchpriority="high" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="ticker">
+      <div class="wrap ticker-inner">
+        <span class="ticker-label">A workspace for</span>
+        <span class="ticker-item">Timestamped writing</span>
+        <span class="ticker-item">Version history</span>
+        <span class="ticker-item">Code &amp; ideas</span>
+        <span class="ticker-item">Your own workspace</span>
+      </div>
+    </div>
+
+    <section id="features" class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Less friction, more thinking</div>
+          <h2>Built for the way<br>you learn and make.</h2>
+        </div>
+        <p>Keep the useful details close. Let your notes grow alongside your understanding, instead of starting over every time.</p>
+      </div>
+
+      <div class="feature-grid product-features">
+        <article class="feature"><div class="feature-icon" aria-hidden="true">↺</div><h3>Writing with history</h3><p>Stamp journal entries as you press Enter. Revisit previous versions with Time Travel and Replay.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">⌘</div><h3>Technical note-taking</h3><p>Code Notes with language selection, syntax highlighting, and comments. Explain your thinking with rich-text formatting and highlights.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">✳</div><h3>Organisation</h3><p>Keep notebooks, pages, and subpages tidy with custom-colour tags, statuses, and pins. Search notes and writing history.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">⊞</div><h3>Flexible workspace</h3><p>Option/Alt-click to open two notes side by side. Collapse panels, enter focus mode, and customise themes and editor preferences.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">+</div><h3>Quick capture</h3><p>Catch an idea while it’s fresh and organise it later. Stay focused on the thought in front of you.</p></article>
+      </div>
+    </section>
+
+    <section class="history-section" id="history">
+      <div class="wrap history-layout">
+        <div class="history-copy">
+          <div class="eyebrow">The InkChron difference</div>
+          <h2>Don't just save the answer.<br>Keep the journey.</h2>
+          <p>Your understanding changes. Your notes change with it. InkChron keeps earlier versions close, so you can revisit the first thought, follow changes, and see how your explanation became clearer. Original writing timestamps stay with your thoughts. Use Time Travel to revisit a note at an earlier moment, or Replay to follow its evolution.</p>
+          <a class="button" href="#workflow">See how it feels <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="history-card" aria-label="Illustrative example of a note’s writing history">
+          <div class="history-card-top">
+            <div>
+              <div class="doc-title">Understanding async Python</div>
+              <div class="doc-meta">Illustrative example · Learning notes</div>
+            </div>
+            <span class="live-pill">● VERSION HISTORY</span>
+          </div>
+          <div class="version">
+            <div class="version-time">Today, 10:42</div>
+            <div class="version-body">
+              <strong>Made the explanation clearer</strong>
+              <p>Async lets a program work on other tasks while it waits for an operation to finish.</p>
+            </div>
+          </div>
+          <div class="version">
+            <div class="version-time">Yesterday</div>
+            <div class="version-body">
+              <strong>Added an example</strong>
+              <p>Useful for network requests, file operations, and other <mark>tasks that involve a lot of waiting.</mark></p>
+            </div>
+          </div>
+          <div class="version">
+            <div class="version-time">Oct 21</div>
+            <div class="version-body">
+              <strong>First draft</strong>
+              <p>Async code can pause one task and allow another task to run.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">A place to think clearly</div>
+          <h2>From quick notes<br>to lasting knowledge.</h2>
+        </div>
+        <p>Move from focused journal writing to a flexible workspace for technical notes and code.</p>
+      </div>
+
+      <div class="workflow-grid">
+        <article class="workspace-card">
+          <figure class="screenshot-frame"><img src="assets/InkChron-Journal.png" width="2189" height="1361" alt="InkChron journal with timestamped writing and the note list hidden" loading="lazy" decoding="async" /><figcaption>Journal Focus</figcaption></figure>
+        </article>
+        <article class="workspace-card">
+          <figure class="screenshot-frame"><img src="assets/InkChron-Code-Notes.png" width="2189" height="1361" alt="InkChron Code Notes editor with JavaScript selected, syntax highlighting, and saved versions" loading="lazy" decoding="async" /><figcaption>Code Notes</figcaption></figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap data-section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Your data, in your hands</div>
+          <h2>Keep your notes close.<br>Keep a backup, too.</h2>
+        </div>
+        <p>InkChron runs in your browser, with no account required for the current version. Your notes are stored locally in that browser. Export and import backups to move or restore your workspace.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="feature-icon">↗</div>
+          <h3>Export and import</h3>
+          <p>Export notes or notebooks as Markdown, or create a complete backup you can restore in another browser.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">▧</div>
+          <h3>Local to your browser</h3>
+          <p>Notes do not automatically sync across devices or back up online. Export a backup regularly and keep it somewhere safe.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">⌂</div>
+          <h3>Know where they're stored</h3>
+          <p>Your notes are saved separately for each browser and website. Keep regular backups, since clearing site data can erase them.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="quote">
+        <div class="quote-mark">“</div>
+        <h2>The best notes aren't the ones you write once. They're the ones you keep making better.</h2>
+        <p>INKCHRON / A WORKSPACE FOR EVOLVING IDEAS</p>
+      </div>
+    </section>
+
+    <section class="faq-section" id="questions">
+      <div class="faq-inner">
+        <h2>Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Do I need an account?</summary><p>No account is required for InkChron. The application runs in your browser and stores your notes locally.</p></details>
+          <details class="faq-item"><summary>What happens if I clear my browser data?</summary><p>Clearing site data may remove your locally stored notes. Export backups regularly; you can import a backup to restore your workspace. Notes are separate in each browser and do not automatically sync.</p></details>
+          <details class="faq-item"><summary>Can I bring my notes from Notion?</summary><p>Export your notes from Notion, then use a file format supported by InkChron’s importer. Choose Markdown or plain text only if your version supports it. This is a file import, not a direct Notion integration or automatic sync; Notion-specific features may not carry over.</p></details>
+          <details class="faq-item"><summary>Can I revisit an earlier version?</summary><p>Yes. Writing history preserves previous versions and original writing timestamps. Time Travel lets you revisit an earlier moment, and Replay lets you follow how a note evolved.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-app" class="wrap app-section">
+      <div class="cta-panel">
+        <div>
+          <h2>Make room for the way your mind works.</h2>
+          <p>Technical notes, evolving ideas, and the history in between.
+</p>
+        </div>
+        <a class="button app-button" data-app-link href="https://inkchron.pages.dev">Open InkChron <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#" aria-label="InkChron home">
+        <img class="brand-mark" src="assets/Glossy Blue Ink Clock Icon.png" alt="" />
+        <span>InkChron</span>
+      </a>
+      <span>© <span id="year"></span> InkChron. Keep your thinking in motion.</span>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="mailto:hello@inkchron.com">Contact</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
