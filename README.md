@@ -4,7 +4,7 @@ Official website for InkChron, a browser-based note-taking workspace that preser
 
 **Website:** https://inkchron.app
 
-**Launch App:** https://inkchron.pages.dev
+**Launch App:** https://app.inkchron.app
 
 ## Project Structure
 
@@ -29,6 +29,10 @@ The production files are generated in `dist/`.
 - Application previews and feature highlights
 - Writing history and workspace overview
 - Direct access to the InkChron application
+
+## Contact email
+
+Official contact: [hello@inkchron.app](mailto:hello@inkchron.app).
 
 ## License
 
