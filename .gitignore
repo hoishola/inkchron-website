@@ -20,3 +20,6 @@ Thumbs.db
 *~
 .cache/
 coverage/
+
+# Desktop installers are hosted outside Git
+*.dmg
