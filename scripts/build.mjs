@@ -8,9 +8,9 @@ const staging = await mkdtemp(path.join(root, '.build-'));
 const files = [
   'index.html', 'style.css', 'script.js',
   'assets/Glossy Blue Ink Clock Icon.png',
-  'assets/InkChron-Main-Workspace.png',
-  'assets/InkChron-Journal.png',
-  'assets/InkChron-Code-Notes.png',
+  'assets/inkchron-workspace-showcase.webp',
+  'assets/inkchron-journal-focus.webp',
+  'assets/inkchron-code-notes.webp',
 ];
 try {
   for (const file of files) {
